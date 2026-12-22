@@ -1,13 +1,26 @@
 {
   "site": "https://siktaknote.com",
   "site_name": "식탁노트",
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "counts": {
     "kitchen": 54,
-    "local": 39,
+    "local": 40,
     "tobaki": 10
   },
   "posts": [
+    {
+      "order": 104,
+      "slug": "winter-festivals-dec24-3-spots",
+      "title": "12월 24일 개막하는 전국 겨울 축제 3곳 — 일정·요금·하루 코스 비교",
+      "description": "내일(12월 24일) 나란히 문을 여는 충남 청양 칠갑산 얼음분수축제, 경기 포천 백운계곡 동장군축제, 전북 남원겨울동화축제 3곳의 공식 일정, 입장·체험 요금, 추천 하루 코스를 표와 그래프로 한눈에 정리했습니다.",
+      "category": "로컬 이야기",
+      "category_slug": "local",
+      "badge": "떠나는 날 · 전국",
+      "date": "2026-12-23",
+      "url": "https://siktaknote.com/posts/winter-festivals-dec24-3-spots.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=winter-festivals-dec24-3-spots",
+      "image": "https://siktaknote.com/assets/photos/ai-winter-festivals-dec24-hero.jpg",
+      "alt": "눈 내린 겨울 계곡의 얼음분수 풍경"
+    },
     {
       "order": 103,
       "slug": "gangwon-food-gift-set-3-checks",
@@ -72,19 +85,6 @@
       "url": "https://siktaknote.com/posts/gamjatteok-steaming-3-tips.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=gamjatteok-steaming-3-tips",
       "image": "https://siktaknote.com/assets/photos/tobaki-gamjatteok-45.jpg",
       "alt": "토박이마을 참감자떡 모듬 공식 상품 원본 사진"
-    },
-    {
-      "order": 98,
-      "slug": "frozen-mandu-steaming-4-steps",
-      "title": "냉동 감자만두 터지지 않게 찌는 4단계 — 쫄깃한 피 살리는 법",
-      "description": "냉동 감자만두를 찌다 보면 바닥에 들러붙거나 피가 터져 육즙이 새어 아쉽죠? 물 끓이는 타이밍, 간격, 찌는 시간, 한 김 식히기까지 딱 네 단계만 맞추면 쫄깃한 식감을 깔끔하게 살릴 수 있습니다.",
-      "category": "토박이마을 먹거리",
-      "category_slug": "tobaki",
-      "badge": "토박이마을 먹거리",
-      "date": "2026-12-22",
-      "url": "https://siktaknote.com/posts/frozen-mandu-steaming-4-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=frozen-mandu-steaming-4-steps",
-      "image": "https://siktaknote.com/assets/photos/tobaki-gogi-gamjamandu-75.jpg",
-      "alt": "토박이마을 고기 감자만두 공식 상품 원본 사진"
     }
   ],
   "by_category": {
@@ -118,6 +118,19 @@
     ],
     "local": [
       {
+        "order": 104,
+        "slug": "winter-festivals-dec24-3-spots",
+        "title": "12월 24일 개막하는 전국 겨울 축제 3곳 — 일정·요금·하루 코스 비교",
+        "description": "내일(12월 24일) 나란히 문을 여는 충남 청양 칠갑산 얼음분수축제, 경기 포천 백운계곡 동장군축제, 전북 남원겨울동화축제 3곳의 공식 일정, 입장·체험 요금, 추천 하루 코스를 표와 그래프로 한눈에 정리했습니다.",
+        "category": "로컬 이야기",
+        "category_slug": "local",
+        "badge": "떠나는 날 · 전국",
+        "date": "2026-12-23",
+        "url": "https://siktaknote.com/posts/winter-festivals-dec24-3-spots.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=winter-festivals-dec24-3-spots",
+        "image": "https://siktaknote.com/assets/photos/ai-winter-festivals-dec24-hero.jpg",
+        "alt": "눈 내린 겨울 계곡의 얼음분수 풍경"
+      },
+      {
         "order": 93,
         "slug": "beolgyo-kkomak-story",
         "title": "벌교 꼬막 이야기 — 뻘배와 태백산맥, 꼬막 3가지 구별법",
@@ -129,19 +142,6 @@
         "url": "https://siktaknote.com/posts/beolgyo-kkomak-story.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=beolgyo-kkomak-story",
         "image": "https://images.unsplash.com/photo-1758638211097-6acf0dcf7720?w=720&q=75&auto=format&fit=crop&h=450",
         "alt": "썰물 때 드러난 갯벌 위에 작은 어선들이 얹혀 있는 바닷가 풍경"
-      },
-      {
-        "order": 92,
-        "slug": "moseulpo-bangeo-story",
-        "title": "모슬포 방어 이야기, 알고 먹으면 더 맛있는 4가지",
-        "description": "겨울 제주 모슬포 방어 이야기를 담았어요. 겨울 방어가 기름진 까닭, 대방어와 부시리 구분법, 부위별로 김과 밥에 곁들이는 먹는 법, 고르는 요령에 올해 방어축제와 방어값 소식, 기생충 안내까지 확인된 내용으로만 차근차근 정리했습니다.",
-        "category": "로컬 이야기",
-        "category_slug": "local",
-        "badge": "그 지역의 맛 · 제주",
-        "date": "2026-12-03",
-        "url": "https://siktaknote.com/posts/moseulpo-bangeo-story.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=moseulpo-bangeo-story",
-        "image": "https://siktaknote.com/assets/cards/moseulpo-bangeo-story-hero.png",
-        "alt": "겨울 제주 바다"
       }
     ],
     "tobaki": [
