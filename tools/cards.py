@@ -14,8 +14,6 @@ import html
 import pathlib
 import sys
 
-from playwright.sync_api import sync_playwright
-
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from content import load_posts  # noqa: E402
@@ -194,6 +192,7 @@ def card_alt(c):
 
 
 def main(only=None):
+    from playwright.sync_api import sync_playwright
     OUT.mkdir(parents=True, exist_ok=True)
     posts = load_posts()
     with sync_playwright() as p:

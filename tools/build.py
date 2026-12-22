@@ -1,11 +1,13 @@
+# -*- coding: utf-8 -*-
 """식탁노트 사이트 빌드.
 
-content/*.md  →  index.html, kitchen.html, local.html, posts/<slug>.html, sitemap.xml, robots.txt
+content/*.md  →  index.html, kitchen.html, local.html, tobaki.html, latest.json, posts/<slug>.html, sitemap.xml, robots.txt
 카드 이미지는 tools/cards.py 로 먼저 만든다.
 
 코너
-  부엌 꿀팁   (category: 부엌 꿀팁)
-  로컬 이야기 (category: 로컬 이야기)  section: 떠나는 날 | 그 지역의 맛 | 옛이야기,  region: 강원 등
+  부엌 꿀팁        (category: 부엌 꿀팁)
+  로컬 이야기      (category: 로컬 이야기)  section: 떠나는 날 | 그 지역의 맛 | 옛이야기,  region: 강원 등
+  토박이마을 먹거리 (category: 토박이마을 먹거리)
 
 본문 표기
   [[card:id]]      front matter cards 의 카드 이미지를 넣는다
@@ -139,6 +141,11 @@ CATS = [
      "seo_title": "로컬 이야기 — 축제 일정과 여행 코스, 향토 음식, 지역 옛이야기",
      "desc": "밥상에서 시작해 지역으로 이어지는 이야기인데요. 가볼 만한 축제와 당일 코스, 그 고장의 맛, 전해 내려오는 옛이야기를 모았습니다. 강원도 이야기를 가장 많이 담고, 전국 곳곳으로도 놀러 가요.",
      "meta": "전국 축제 일정과 여행 코스, 지역의 향토 음식, 지방의 전설과 옛이야기를 정리한 식탁노트 로컬 이야기 모음입니다."},
+    {"name": "토박이마을 먹거리", "slug": "tobaki",
+     "title": "토박이마을 먹거리",
+     "seo_title": "토박이마을 먹거리 — 강원 감자만두·옹심이·메밀전병·선물세트 안내",
+     "desc": "강원 원주에서 만드는 토박이마을의 감자만두, 감자옹심이, 메밀전병, 산나물 먹거리와 선물세트를 맛있게 즐기는 조리 요령과 고르는 기준을 모았습니다.",
+     "meta": "토박이마을 감자만두, 감자옹심이, 메밀전병, 곤드레, 선물세트의 조리법·보관법·구성 비교를 정리한 식탁노트 토박이마을 먹거리 모음입니다."},
 ]
 CAT_BY_NAME = {c["name"]: c for c in CATS}
 SECTIONS = [
@@ -579,7 +586,11 @@ def build_index(posts):
     featured = next((p for p in newest_first(posts) if p.get("featured")), newest_first(posts)[0])
     rest = [p for p in posts if p is not featured]
     blocks = []
-    for cat in reversed(CATS):  # 새로 생긴 로컬 이야기를 먼저 보여준다
+    cat_by_slug = {c["slug"]: c for c in CATS}
+    for slug in ("local", "kitchen", "tobaki"):
+        cat = cat_by_slug.get(slug)
+        if not cat:
+            continue
         items = [p for p in rest if p["category"] == cat["name"]]
         if items:
             total = sum(1 for p in posts if p["category"] == cat["name"])
@@ -589,10 +600,10 @@ def build_index(posts):
     body = f"""<main class="wrap">
 <section class="home-hero">
   <div class="hh-text">
-    <p class="eyebrow">Kitchen · Local · Stories</p>
+    <p class="eyebrow">Kitchen · Local · Tobaki</p>
     <h1>{e(h1a)}<br>{e(h1b)}</h1>
-    <p class="hh-lead">떡이 딱딱해져서 막막했던 순간의 해결법부터, 밥상에서 시작해 우리 지역 곳곳으로 떠나는 축제 소식과 맛 이야기, 옛이야기까지 쉽고 따뜻하게 모았습니다.</p>
-    <div class="hh-actions"><a class="btn" href="kitchen.html">부엌 꿀팁 보기<span aria-hidden="true">→</span></a><a class="btn-line" href="local.html">로컬 이야기</a></div>
+    <p class="hh-lead">떡이 딱딱해져서 막막했던 순간의 해결법부터, 밥상에서 시작해 우리 지역 곳곳으로 떠나는 축제 소식과 맛 이야기, 토박이마을 먹거리 조리·보관 요령까지 쉽고 따뜻하게 모았습니다.</p>
+    <div class="hh-actions"><a class="btn" href="kitchen.html">부엌 꿀팁 보기<span aria-hidden="true">→</span></a><a class="btn-line" href="local.html">로컬 이야기</a><a class="btn-line" href="tobaki.html">토박이마을 먹거리</a></div>
   </div>
   <figure class="hh-visual">
     <a href="posts/{featured['slug']}.html"><img src="{hero_src(featured, 960, 1080)}" alt="{e(featured['hero']['alt'])}" width="960" height="1080" fetchpriority="high" onerror="this.style.visibility='hidden'"></a>
@@ -615,7 +626,7 @@ def build_index(posts):
     ]
     return page(
         title=f"{SITE_NAME} — {TAGLINE}",
-        description="굳은 떡 살리기, 나물 쓴맛 빼기 같은 부엌 꿀팁과 전국 축제 코스, 향토 음식, 지방의 옛이야기를 정리하는 식탁노트입니다.",
+        description="굳은 떡 살리기, 나물 쓴맛 빼기 같은 부엌 꿀팁과 전국 축제 코스, 향토 음식, 지방의 옛이야기, 토박이마을 먹거리 조리·선물 가이드를 정리하는 식탁노트입니다.",
         canonical=f"{SITE}/",
         body=body,
         depth=0,
@@ -687,9 +698,10 @@ def build_static(slug, title, description, h1, inner):
 ABOUT = f"""
 <p>안녕하세요, 식탁노트예요. 밥상 위에서 생기는 작은 궁금증을 같이 풀어 보려고 만든 사이트입니다. 굳어 버린 떡은 어떻게 살리지, 사 온 무는 어떻게 두어야 끝까지 쓸 수 있지, 이번 주말 축제는 언제 어떻게 가면 편할까. 이런 질문에 차근차근 답해 드리는 게 목표예요.</p>
 
-<h3>두 개의 코너가 있어요</h3>
+<h3>세 개의 코너가 있어요</h3>
 <p><strong>부엌 꿀팁</strong>에서는 냄새 잡기, 식재료 보관, 손질처럼 부엌에서 바로 써먹는 방법을 정리하는데요. 왜 그렇게 하면 되는지도 함께 적어서, 상황이 조금 달라져도 응용할 수 있게 하려고 합니다.</p>
 <p><strong>로컬 이야기</strong>에서는 밥상에서 시작해 지역으로 이어지는 이야기를 다룹니다. 가 볼 만한 축제와 하루 코스, 그 고장의 향토 음식, 전해 내려오는 옛이야기를 모아요. 강원도 이야기를 가장 많이 담고, 전국 곳곳으로도 놀러 갑니다.</p>
+<p><strong>토박이마을 먹거리</strong>에서는 감자만두, 감자옹심이, 메밀전병, 산나물, 선물세트처럼 토박이마을 제품을 집에서 가장 맛있게 즐기는 조리법과 보관·선택 기준을 정리합니다. 공식 제품 원본 사진을 그대로 쓰고, 관련 제품 안내도 투명하게 표시해요.</p>
 
 <h3>글은 이렇게 만들어요</h3>
 <p>글은 AI 도구의 도움을 받아 초안을 쓰고, 운영자가 내용을 확인한 뒤에 올립니다. 축제 일정이나 옛이야기처럼 사실 확인이 필요한 글은 공식 사이트, 한국관광공사, 한국민족문화대백과사전 같은 공개된 자료를 바탕으로 하고, 확인하지 못한 부분은 확인하지 못했다고 그대로 적어요. 행사 정보에는 확인한 날짜를 함께 밝히고, 바뀐 내용이 있으면 고쳐 쓰고 있습니다.</p>
@@ -813,6 +825,39 @@ def build_rss(posts):
             f"<lastBuildDate>{rfc(latest)}</lastBuildDate>{''.join(items)}</channel></rss>\n")
 
 
+def latest_item(p):
+    """자사몰(mytobaki.com) 등 외부 보조 피드용 단일 글 메타데이터."""
+    return {
+        "order": p["order"],
+        "slug": p["slug"],
+        "title": p["title"],
+        "description": p["description"],
+        "category": p["category"],
+        "category_slug": cat_of(p)["slug"],
+        "badge": label_of(p),
+        "date": p["date"],
+        "url": f"{SITE}/posts/{p['slug']}.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign={p['slug']}",
+        "image": hero_src(p, 720, 450),
+        "alt": p["hero"]["alt"],
+    }
+
+
+def build_latest_json(posts):
+    ordered = newest_first(posts)
+    by_category = {}
+    for c in CATS:
+        by_category[c["slug"]] = [latest_item(p) for p in ordered if p["category"] == c["name"]][:2]
+    payload = {
+        "site": SITE,
+        "site_name": SITE_NAME,
+        "generated_at": max(p.get("updated", p["date"]) for p in posts),
+        "counts": {c["slug"]: sum(1 for p in posts if p["category"] == c["name"]) for c in CATS},
+        "posts": [latest_item(p) for p in ordered[:6]],
+        "by_category": by_category,
+    }
+    return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+
+
 def main():
     posts = load_posts()
     for p in posts:
@@ -839,8 +884,9 @@ def main():
         ads_txt.unlink()
     (ROOT / "sitemap.xml").write_text(build_sitemap(posts), encoding="utf-8")
     (ROOT / "rss.xml").write_text(build_rss(posts), encoding="utf-8")
+    (ROOT / "latest.json").write_text(build_latest_json(posts), encoding="utf-8")
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
-    print("index, categories, sitemap, robots")
+    print("index, categories, sitemap, rss, latest.json, robots")
 
 
 if __name__ == "__main__":

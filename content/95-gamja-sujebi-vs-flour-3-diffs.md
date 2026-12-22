@@ -1,7 +1,7 @@
 ---
 order: 95
 slug: gamja-sujebi-vs-flour-3-diffs
-category: 부엌 꿀팁
+category: 토박이마을 먹거리
 date: 2026-12-22
 title: 감자수제비와 밀가루 수제비, 식감과 조리가 다른 3가지 차이
 description: 같은 수제비라도 감자로 반죽하면 식감과 국물 맛, 끓이는 요령이 확 달라집니다. 밀가루 0% 감자수제비(옹제비)를 기준으로 밀가루 수제비와 다른 세 가지 차이를 정리했습니다.

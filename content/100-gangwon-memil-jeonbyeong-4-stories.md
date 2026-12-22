@@ -1,9 +1,7 @@
 ---
 order: 100
 slug: gangwon-memil-jeonbyeong-4-stories
-category: 로컬 이야기
-section: 그 지역의 맛
-region: 강원
+category: 토박이마을 먹거리
 date: 2026-12-22
 title: 강원도 메밀전병과 메밀만두를 즐기는 4가지 이야기
 description: 척박한 산간 땅에서 자란 강원도 메밀은 전병과 만두로 식탁에 올라왔습니다. 구수한 메밀피의 매력과 김치·산나물·백김치 메밀만두까지 골라 즐기는 네 가지 이야기를 들려드립니다.

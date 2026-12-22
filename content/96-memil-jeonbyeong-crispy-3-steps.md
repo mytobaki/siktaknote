@@ -1,7 +1,7 @@
 ---
 order: 96
 slug: memil-jeonbyeong-crispy-3-steps
-category: 부엌 꿀팁
+category: 토박이마을 먹거리
 date: 2026-12-22
 title: 메밀전병 바삭하게 굽는 불 조절 3단계 — 찢어지지 않고 노릇하게
 description: 메밀전병을 프라이팬에 굽다가 피가 찢어지거나 속만 차갑게 남아 아쉬우셨죠? 중약불 예열, 기름 두르는 양, 뒤집는 타이밍까지 딱 세 단계만 맞추면 겉은 바삭하고 속은 촉촉하게 구울 수 있습니다.

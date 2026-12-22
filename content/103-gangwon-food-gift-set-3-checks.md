@@ -1,9 +1,7 @@
 ---
 order: 103
 slug: gangwon-food-gift-set-3-checks
-category: 로컬 이야기
-section: 그 지역의 맛
-region: 강원
+category: 토박이마을 먹거리
 date: 2026-12-22
 title: 연말·명절 강원도 먹거리 선물세트 고를 때 확인하는 3가지
 description: 고마운 분께 보낼 선물세트를 고를 때는 가격보다 받는 분의 식구 수, 구성 다양성, 인증과 포장 상태를 먼저 보면 실패가 없습니다. 토박이마을 선물세트 3·4·9호 기준으로 정리했습니다.

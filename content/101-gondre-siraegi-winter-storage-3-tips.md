@@ -1,7 +1,7 @@
 ---
 order: 101
 slug: gondre-siraegi-winter-storage-3-tips
-category: 부엌 꿀팁
+category: 토박이마을 먹거리
 date: 2026-12-22
 title: 겨울 밥상 곤드레·시래기 향 살리는 손질·보관 3가지
 description: 말린 곤드레나 시래기를 삶아 두고 나면 금세 쉬거나 향이 날아가 버리죠? 불리고 삶는 물 온도, 물기 빼기, 소분 냉동법까지 딱 세 가지만 챙기면 겨울 내내 향긋하게 꺼내 드실 수 있습니다.

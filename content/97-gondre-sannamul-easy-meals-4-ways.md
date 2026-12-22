@@ -1,9 +1,7 @@
 ---
 order: 97
 slug: gondre-sannamul-easy-meals-4-ways
-category: 로컬 이야기
-section: 그 지역의 맛
-region: 강원
+category: 토박이마을 먹거리
 date: 2026-12-22
 title: 강원도 곤드레·산나물로 차리는 간편한 한 끼 4가지 방법
 description: 향긋한 강원도 곤드레나물과 산나물, 매번 불리고 삶기 번거로우셨죠? 주먹밥부터 굴림만두, 산나물만두, 메밀전병까지 집에서 손쉽게 즐기는 네 가지 방법을 소개합니다.
