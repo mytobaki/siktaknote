@@ -30,8 +30,8 @@ BASE_CSS = """
   --good:#141414; --good-bg:#f0f0ef;
   --mid:#6e6e6e;  --mid-bg:#f6f6f5;
   --bad:#9b2c2c;  --bad-bg:#f8eeee;
-  --serif:'Noto Sans CJK KR', sans-serif;
-  --sans:'Noto Sans CJK KR', sans-serif;
+  --serif:'Noto Sans CJK KR', 'Noto Sans KR', sans-serif;
+  --sans:'Noto Sans CJK KR', 'Noto Sans KR', sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:%dpx;height:%dpx;overflow:hidden}

@@ -44,7 +44,7 @@ POLICY_DATE = "2026-10-04"
 e = html.escape
 # 스타일이 바뀌면 주소 뒤 번호가 바뀌어 브라우저가 옛 CSS 를 쓰지 않는다
 import hashlib  # noqa: E402
-CSS_VER = hashlib.md5((ROOT / "assets" / "style.css").read_bytes()).hexdigest()[:8]
+CSS_VER = hashlib.md5((ROOT / "assets" / "style.css").read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]
 
 
 def site_cfg(key):
