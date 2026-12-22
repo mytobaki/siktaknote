@@ -40,7 +40,7 @@ SITE_NAME = "식탁노트"
 TAGLINE = "밥상 위의 작은 궁금증, 같이 풀어봐요"
 OPERATOR = "김성호"
 CONTACT_EMAIL = "tobaki@mytobaki.com"
-POLICY_DATE = "2026-10-04"
+POLICY_DATE = "2026-12-22"
 e = html.escape
 # 스타일이 바뀌면 주소 뒤 번호가 바뀌어 브라우저가 옛 CSS 를 쓰지 않는다
 import hashlib  # noqa: E402
@@ -60,6 +60,73 @@ def adsense_client():
     """tools/site.json 의 adsense_client (예: ca-pub-1234567890123456). 비어 있으면 광고 코드를 넣지 않는다."""
     cid = site_cfg("adsense_client")
     return cid if re.fullmatch(r"ca-pub-\d{10,20}", cid) else ""
+
+
+def ga4_id():
+    """tools/site.json 의 ga4_measurement_id (예: G-XXXXXXXXXX). 비어 있으면 GA4 코드를 넣지 않는다."""
+    gid = site_cfg("ga4_measurement_id")
+    return gid if re.fullmatch(r"G-[A-Z0-9]{6,20}", gid) else ""
+
+
+def with_utm(url, slug):
+    """자사몰 등 외부 링크에 기존 쿼리를 보존하면서 UTM 파라미터를 병합한다."""
+    parts = urllib.parse.urlsplit(str(url).strip())
+    query = dict(urllib.parse.parse_qsl(parts.query, keep_blank_values=True))
+    query.setdefault("utm_source", "siktaknote")
+    query.setdefault("utm_medium", "article")
+    query.setdefault("utm_campaign", slug)
+    return urllib.parse.urlunsplit((parts.scheme, parts.netloc, parts.path, urllib.parse.urlencode(query), parts.fragment))
+
+
+def related_products_box(post):
+    """front matter related_products 가 있는 글에만 관련 제품 박스를 출력한다."""
+    items = post.get("related_products") or []
+    if not items:
+        return ""
+    rows = []
+    for item in items:
+        name = str(item.get("name", "")).strip()
+        url = str(item.get("url", "")).strip()
+        reason = str(item.get("reason", "")).strip()
+        if not name or not url:
+            continue
+        href = with_utm(url, post["slug"])
+        reason_html = f'<p class="rp-reason">{e(reason)}</p>' if reason else ""
+        rows.append(
+            f'<li><a href="{e(href)}" target="_blank" rel="noopener"><strong>{e(name)}</strong>'
+            f'<span class="rp-arrow" aria-hidden="true">→</span></a>{reason_html}</li>'
+        )
+    if not rows:
+        return ""
+    return (
+        '<section class="related-products" aria-label="함께 살펴볼 관련 제품">'
+        '<h2>함께 살펴볼 관련 제품</h2>'
+        f'<ul class="rp-list">{"".join(rows)}</ul>'
+        '<p class="rp-note">식탁노트는 ㈜토박이마을이 함께 운영하는 식문화 기록 공간으로, '
+        '글 주제와 직접 관련된 자사 제품을 안내할 수 있습니다.</p>'
+        '</section>'
+    )
+
+
+def faq_jsonld(post):
+    """front matter faq 리스트가 있으면 FAQPage JSON-LD 딕셔너리를 돌려준다."""
+    items = post.get("faq") or []
+    if not items:
+        return None
+    entities = []
+    for item in items:
+        q = str(item.get("q") or item.get("question") or "").strip()
+        a = str(item.get("a") or item.get("answer") or "").strip()
+        if not q or not a:
+            continue
+        entities.append({
+            "@type": "Question",
+            "name": q,
+            "acceptedAnswer": {"@type": "Answer", "text": a},
+        })
+    if not entities:
+        return None
+    return {"@type": "FAQPage", "mainEntity": entities}
 
 CATS = [
     {"name": "부엌 꿀팁", "slug": "kitchen",
@@ -230,6 +297,10 @@ def page(*, title, description, canonical, body, depth, og_image=None, og_type="
     if ads:
         meta.append(f'<meta name="google-adsense-account" content="{ads}">')
         meta.append(f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ads}" crossorigin="anonymous"></script>')
+    gid = ga4_id()
+    if gid:
+        meta.append(f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>')
+        meta.append(f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","{gid}");</script>')
     nav = "".join(f'<a href="{pre}{c["slug"]}.html">{e(c["name"])}</a>' for c in CATS) + f'<a href="{pre}about.html">소개</a>'
     return f"""<!doctype html>
 <html lang="ko">
@@ -448,6 +519,9 @@ def build_post(post, posts):
             {"@type": "ListItem", "position": 3, "name": post["title"], "item": url},
         ],
     }]
+    faq_ld = faq_jsonld(post)
+    if faq_ld:
+        jsonld.append(faq_ld)
     crumb = f'<a href="../index.html">홈</a> › <a href="../{cat["slug"]}.html">{e(cat["name"])}</a>'
     if post.get("section"):
         crumb += f' › <a href="../{cat["slug"]}.html#{e(post["section"])}">{e(post["section"])}</a>'
@@ -469,6 +543,7 @@ def build_post(post, posts):
   <div class="prose">
 {render_body(post)}
   </div>
+  {related_products_box(post)}
   <ul class="tags" aria-label="검색 키워드">{tags}</ul>
   {share_block(url, post['title'], 'bottom')}
   {pn}
@@ -627,10 +702,18 @@ ABOUT = f"""
 <p>글에 쓰인 사진 가운데 일부는 <a href="https://unsplash.com/?utm_source=siktaknote&amp;utm_medium=referral" rel="noopener">Unsplash</a>의 무료 이미지이고, 사진을 찍은 분의 이름을 글마다 밝혀 두었습니다. 앞으로 이 사이트에는 구글 애드센스 같은 광고가 게재될 수 있는데요. 광고가 붙더라도 글의 내용은 광고와 관계없이 쓰고, 광고 관련 안내는 <a href="privacy.html">개인정보처리방침</a>에 적어 두었습니다.</p>
 
 <h3>운영자</h3>
-<p>식탁노트는 {OPERATOR}가 운영합니다.</p>
+<p>식탁노트는 ㈜토박이마을의 대표 {OPERATOR}가 운영합니다. 강원도 먹거리와 밥상 이야기를 기록하는 별도 공간으로, 글의 주제와 직접 맞닿아 있는 경우에는 <a href="https://mytobaki.com/?utm_source=siktaknote&amp;utm_medium=about&amp;utm_campaign=brand" rel="noopener">토박이마을</a>의 관련 제품을 함께 소개하기도 합니다.</p>
 """
 
-PRIVACY = f"""
+def build_privacy():
+    stats_text = (
+        '방문자의 이용 흐름을 이해하고 더 나은 글을 만들기 위해 Google 애널리틱스(GA4)를 사용하고 있습니다. '
+        '수집된 정보는 통계 분석 목적으로만 쓰이며 개인을 식별하는 데 쓰지 않습니다. '
+        '브라우저 설정이나 <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google 애널리틱스 차단 부가기능</a>으로 수집을 거부하실 수 있습니다.'
+        if ga4_id()
+        else '현재는 방문자 통계 도구를 쓰지 않아요. 앞으로 도입하게 되면 이 방침에 쓰는 도구와 목적을 먼저 적어 두겠습니다.'
+    )
+    return f"""
 <p>식탁노트(siktaknote.com, 이하 "사이트")는 방문해 주시는 분들의 개인정보를 소중하게 다룹니다. 이 방침은 사이트에서 어떤 정보가 쓰이는지, 광고와 쿠키는 어떻게 다뤄지는지 알려 드리기 위한 글이에요.</p>
 
 <h3>1. 직접 수집하는 개인정보</h3>
@@ -653,7 +736,7 @@ PRIVACY = f"""
 <p>사이트는 글꼴(Google Fonts)과 일부 사진(Unsplash)을 해당 서비스의 서버에서 불러와요. 이때 방문자의 IP 주소와 브라우저 정보가 해당 서비스에 전달될 수 있어요. 글 안에 있는 공식 사이트 등 외부 링크로 이동하면 그 사이트의 개인정보 방침이 적용됩니다.</p>
 
 <h3>5. 방문 통계</h3>
-<p>현재는 방문자 통계 도구를 쓰지 않아요. 앞으로 도입하게 되면 이 방침에 쓰는 도구와 목적을 먼저 적어 두겠습니다.</p>
+<p>{stats_text}</p>
 
 <h3>6. 어린이의 개인정보</h3>
 <p>사이트는 만 14세 미만 어린이의 개인정보를 수집하지 않습니다.</p>
@@ -665,6 +748,9 @@ PRIVACY = f"""
 <p>이 방침의 내용이 바뀌면 이 페이지에 새로 적고 날짜를 고치겠습니다.</p>
 <p>시행일: {POLICY_DATE.replace("-", ".")}</p>
 """
+
+
+PRIVACY = build_privacy()
 
 CONTACT = f"""
 <p>식탁노트에 궁금한 점이나 하고 싶은 말씀이 있으면 편하게 메일을 보내 주세요.</p>

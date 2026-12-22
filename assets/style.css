@@ -212,5 +212,17 @@ img{max-width:100%;height:auto;display:block}
 .site-footer .foot-links a:hover{text-decoration:underline;text-underline-offset:4px}
 .foot-small{font-size:.72rem !important;color:var(--faint) !important}
 
+/* related products (흑백 미니멀 유지) */
+.related-products{margin:40px 0 8px;padding:22px 0 18px;border-top:1px solid var(--fg);border-bottom:1px solid var(--line)}
+.related-products h2{margin:0 0 14px;font-size:.76rem;font-weight:700;letter-spacing:.18em;color:var(--fg)}
+.rp-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.rp-list li{padding-bottom:12px;border-bottom:1px solid var(--line)}
+.rp-list li:last-child{padding-bottom:0;border-bottom:none}
+.rp-list a{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;color:var(--fg);font-size:.94rem;line-height:1.45}
+.rp-list a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.rp-arrow{font-size:.86rem;color:var(--muted);flex:none}
+.rp-reason{margin:4px 0 0;font-size:.82rem;line-height:1.55;color:var(--muted);font-weight:300}
+.rp-note{margin:14px 0 0;font-size:.74rem;line-height:1.55;color:var(--muted);font-weight:300}
+
 a:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
 @media (prefers-reduced-motion: reduce){*{transition:none !important}}
