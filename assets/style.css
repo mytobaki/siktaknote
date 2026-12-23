@@ -246,5 +246,6 @@ img{max-width:100%;height:auto;display:block}
 .sn-svg-fig figcaption{font-size:.72rem;color:var(--muted);margin-top:10px;text-align:right}
 @media (max-width:520px){.sn-bar-row{grid-template-columns:minmax(64px,90px) minmax(0,1fr) auto;gap:8px;font-size:.82rem}}
 
+.h-ico{display:inline-block;margin-right:.35em;font-style:normal;letter-spacing:0}
 a:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
 @media (prefers-reduced-motion: reduce){*{transition:none !important}}

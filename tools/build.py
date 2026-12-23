@@ -80,6 +80,74 @@ def with_utm(url, slug):
     return urllib.parse.urlunsplit((parts.scheme, parts.netloc, parts.path, urllib.parse.urlencode(query), parts.fragment))
 
 
+CAT_EMOJI = {"로컬 이야기": "🗺️", "부엌 꿀팁": "🍳", "토박이마을 이야기": "🥟"}
+SEC_EMOJI = {"떠나는 날": "🚗", "그 지역의 맛": "🍲", "옛이야기": "📜"}
+HEADING_EMOJI_RULES = [
+    (r"자주\s*묻는|faq|궁금|질문", "❓"),
+    (r"주의|조심|실수|실패|기생충|알레르기|위험|피하|안\s*돼|망가지|상하", "⚠️"),
+    (r"출처|참고|근거|기준일|확인|기록|안내", "📋"),
+    (r"문의|연락|이메일|메일", "✉️"),
+    (r"개인정보|어린이|접속|쿠키|방침", "🔒"),
+    (r"사진과\s*광고|광고|저작권", "📸"),
+    (r"운영자|두\s*개의\s*코너|세\s*개의\s*코너|코너|만들어요|잘못된", "📌"),
+    (r"선물|명절|답례|포장|감사|집들이|손님상", "🎁"),
+    (r"가격|요금|비용|입장료|시세|예매|할인|돈|값", "💰"),
+    (r"차이|구별|구분|비교|기준|종류|고르|선택|고르는", "🔍"),
+    (r"마무리|기억하실|마지막으로|요약|한눈에|핵심|결론|정리", "✅"),
+    (r"냉동|냉장|보관|얼리|해동|성의|밀폐|유통|소비기한|얼마나\s*버틸|오래\s*두", "🧊"),
+    (r"찜기|찌기|찌는|쪄\s*먹|김이\s*오|면포|수증기", "♨️"),
+    (r"프라이팬|굽기|굽는|구워|바삭|부치|예열|기름|불\s*조절|뒤집", "🍳"),
+    (r"끓이|삶|육수|국물|팥죽|만둣국|전골|찌개|국밥|냉면|비빔밥|칼국수|막국수|동치미|곰탕|설렁탕|된장국", "🍲"),
+    (r"옹심이|수제비|감자떡|감자전|감자", "🥔"),
+    (r"만두", "🥟"),
+    (r"떡|송편|인절미|부꾸미|가래떡|경단", "🍡"),
+    (r"전병|메밀", "🥞"),
+    (r"김치|김장|배추|깍두기|겉절이|절이|버무리|숙성|군내", "🥬"),
+    (r"곤드레|산나물|시래기|나물|취나물|무말랭이|채소|시금치|콩나물|연근|생강|마늘|양파|대파|고추|버섯|상추|무\s|당근|호박|단호박", "🌿"),
+    (r"방어|꼬막|도루묵|과메기|황태|굴|고등어|생선|비린내|갯벌|뻘배|어선|바다|항구|해물|멸치|부시리|어획", "🐟"),
+    (r"주먹밥|밥|쌀|누룽지|식사|아침|혼밥|도시락", "🍚"),
+    (r"커피|카페|드립|라떼|유자청|차\b", "☕"),
+    (r"배|감|귤|딸기|사과|바나나|밤|은행|곶감|과일|달콤|유자", "🍊"),
+    (r"고기|한우|돼지|닭갈비|소고기|육류|핏물", "🥩"),
+    (r"계란|달걀|두부", "🥚"),
+    (r"손질|씻|냄새|떼는|말리|벗기|껍질|불리|식히|고명|채썰|썰기|두께", "✨"),
+    (r"축제|행사|공연|불꽃|낙화|프로그램|개막|라이브|무대|일정|시간표", "🎉"),
+    (r"일출|해돋이|새해|동지", "🌅"),
+    (r"단풍|은행나무|가을|낙엽", "🍂"),
+    (r"겨울|눈|얼음|결빙|빛축제|추위|날씨", "❄️"),
+    (r"코스|여행|나들이|가는\s*길|교통|셔틀|주차|버스|KTX|기차|지도|장소|둘러보|떠나", "🚗"),
+    (r"전설|설화|유래|옛이야기|이야기|풍습|동지책력|동지헌말|소설|태백산맥|역사|기록|달력|버선|호랑이", "📜"),
+    (r"만들|방법|단계|순서|레시피|팁|요령|이렇게|포인트", "🥄"),
+    (r"곁들|조합|어울|먹는\s*법|맛있|추천|안주|간식|상차림", "🍽️"),
+]
+CAT_DEFAULT_EMOJI = {"부엌 꿀팁": "🥄", "로컬 이야기": "🌿", "토박이마을 이야기": "🍽️"}
+_STARTS_WITH_EMOJI = re.compile(r"^[\U0001F300-\U0001FAFF\u2600-\u27BF]")
+
+
+def ico(emoji):
+    return f'<span class="h-ico" aria-hidden="true">{emoji}</span>'
+
+
+def pick_heading_emoji(text, category=""):
+    plain = re.sub(r"<[^>]+>", "", html.unescape(text)).strip()
+    if not plain or _STARTS_WITH_EMOJI.match(plain):
+        return ""
+    for pat, em in HEADING_EMOJI_RULES:
+        if re.search(pat, plain, re.I):
+            return em
+    return CAT_DEFAULT_EMOJI.get(category, "📌")
+
+
+def add_heading_emojis(html_str, category=""):
+    def repl(m):
+        tag, attrs, inner = m.group(1), m.group(2), m.group(3)
+        em = pick_heading_emoji(inner, category)
+        if not em:
+            return m.group(0)
+        return f"<{tag}{attrs}>{ico(em)}{inner}</{tag}>"
+    return re.sub(r"<(h[23])([^>]*)>([\s\S]*?)</\1>", repl, html_str, flags=re.I)
+
+
 def related_products_box(post):
     """front matter related_products 가 있는 글에만 관련 제품 박스를 출력한다."""
     items = post.get("related_products") or []
@@ -102,7 +170,7 @@ def related_products_box(post):
         return ""
     return (
         '<section class="related-products" aria-label="함께 살펴볼 관련 제품">'
-        '<h2>함께 살펴볼 관련 제품</h2>'
+        f'<h2>{ico("🛒")}함께 살펴볼 관련 제품</h2>'
         f'<ul class="rp-list">{"".join(rows)}</ul>'
         '<p class="rp-note">식탁노트는 ㈜토박이마을이 함께 운영하는 식문화 기록 공간으로, '
         '글 주제와 직접 관련된 자사 제품을 안내할 수 있습니다.</p>'
@@ -263,6 +331,7 @@ def render_body(post):
             body = body[:pos] + text + "\n" + body[pos:]
     out = markdown.markdown(body, extensions=["tables", "sane_lists"])
     out = out.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
+    out = add_heading_emojis(out, post.get("category", ""))
     return out
 
 
@@ -545,7 +614,7 @@ def build_post(post, posts):
   <p class="meta">{date_html} · {mins}분이면 읽어요</p>
   {share_block(url, post['title'], 'top')}
   <figure class="hero">{hero_html(post, 1280, 720, '../')}{credit(post)}</figure>
-  <section class="summary" aria-label="3줄 요약"><h2>3줄 요약</h2><ul>{summary}</ul></section>
+  <section class="summary" aria-label="3줄 요약"><h2>{ico("📌")}3줄 요약</h2><ul>{summary}</ul></section>
   {info_box(post)}
   <div class="prose">
 {render_body(post)}
@@ -555,7 +624,7 @@ def build_post(post, posts):
   {share_block(url, post['title'], 'bottom')}
   {pn}
 </article>
-<section class="more"><h2>{e(more_title)}</h2><div class="grid">{rel}</div></section>
+<section class="more"><h2>{ico("📖")}{e(more_title)}</h2><div class="grid">{rel}</div></section>
 </main>
 {SHARE_SCRIPT}"""
     return page(
@@ -577,7 +646,7 @@ def section_block(cat, posts, total, limit=6):
     if total > limit:
         more = f'<a class="list-more" href="{cat["slug"]}.html">전체 {total}편 보기 →</a>'
     return f"""<section id="{cat['slug']}" class="list">
-  <div class="list-head"><h2>{e(cat['name'])}</h2><span>{total}편</span>{more}</div>
+  <div class="list-head"><h2>{ico(CAT_EMOJI.get(cat["name"], "📌"))}{e(cat['name'])}</h2><span>{total}편</span>{more}</div>
   <div class="grid">{"".join(post_card(p, 0) for p in shown[:limit])}</div>
 </section>"""
 
@@ -645,12 +714,12 @@ def build_category(cat, posts):
             if not sub:
                 continue
             groups.append(
-                f'<section id="{e(s)}" class="list"><div class="list-head"><h2>{e(s)}</h2><span>{len(sub)}편 · {e(desc)}</span></div>'
+                f'<section id="{e(s)}" class="list"><div class="list-head"><h2>{ico(SEC_EMOJI.get(s, "📌"))}{e(s)}</h2><span>{len(sub)}편 · {e(desc)}</span></div>'
                 f'<div class="grid">{"".join(post_card(p, 0) for p in sub)}</div></section>'
             )
         inner = f'<div class="chips" aria-label="분류">{chips}</div>{"".join(groups)}'
     else:
-        inner = (f'<section class="list"><div class="list-head"><h2>{e(cat["name"])}</h2><span>{len(items)}편</span></div>'
+        inner = (f'<section class="list"><div class="list-head"><h2>{ico(CAT_EMOJI.get(cat["name"], "📌"))}{e(cat["name"])}</h2><span>{len(items)}편</span></div>'
                  f'<div class="grid">{"".join(post_card(p, 0) for p in items)}</div></section>')
     body = f"""<main class="wrap">
 <section class="intro">
@@ -688,7 +757,7 @@ def build_static(slug, title, description, h1, inner):
   <p class="crumb"><a href="index.html">홈</a> › {e(h1)}</p>
   <h1>{e(h1)}</h1>
   <div class="prose">
-{inner}
+{add_heading_emojis(inner)}
   </div>
 </article>
 </main>"""
