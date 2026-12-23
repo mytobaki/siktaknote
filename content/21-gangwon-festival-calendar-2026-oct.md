@@ -4,7 +4,6 @@ slug: gangwon-festival-calendar-2026-oct
 category: 로컬 이야기
 section: 떠나는 날
 region: 강원
-featured: true
 date: 2026-10-03
 updated: 2026-12-22
 title: 2026년 10월 강원도 축제 일정 — 날짜별로 한눈에 정리 (행사 종료)

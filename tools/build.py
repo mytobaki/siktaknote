@@ -21,7 +21,7 @@ content/*.md  →  index.html, kitchen.html, local.html, tobaki.html, latest.jso
 행사 정보 박스 (선택)
   info: {rows: [{label, value}], links: [{label, url}], checked: 2026-10-03, note?: 문구}
 
-홈 상단 큰 카드: front matter 에 featured: true 인 글 (없으면 가장 최근 글)
+홈 상단 큰 카드: 항상 가장 최신 발행 글(newest_first(posts)[0])이 자동 노출된다
 """
 import html
 import json
@@ -583,7 +583,7 @@ def section_block(cat, posts, total, limit=6):
 
 
 def build_index(posts):
-    featured = next((p for p in newest_first(posts) if p.get("featured")), newest_first(posts)[0])
+    featured = newest_first(posts)[0]
     rest = [p for p in posts if p is not featured]
     blocks = []
     cat_by_slug = {c["slug"]: c for c in CATS}
