@@ -1,7 +1,7 @@
 ---
 order: 99
 slug: gamjatteok-steaming-3-tips
-category: 토박이마을 먹거리
+category: 토박이마을 이야기
 date: 2026-12-22
 title: 감자떡 쫄깃하게 찌고 보관하는 3가지 요령 — 굳지 않게 즐기는 법
 description: 감자떡은 찌는 시간과 식히는 타이밍만 맞춰도 말랑하고 쫄깃한 식감이 훨씬 오래갑니다. 찜기 조리법, 기름 살짝 바르는 요령, 냉동 보관법까지 딱 세 가지로 정리했습니다.

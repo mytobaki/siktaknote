@@ -1,7 +1,7 @@
 ---
 order: 102
 slug: manduguk-gamja-sujebi-3-ideas
-category: 토박이마을 먹거리
+category: 토박이마을 이야기
 date: 2026-12-22
 title: 겨울 만둣국·전골에 잘 어울리는 만두 고르는 3가지 기준
 description: 끓는 국물에 넣으면 피가 쉽게 풀어져 버리는 만두가 있는가 하면, 마지막 한 숟갈까지 쫄깃한 만두도 있습니다. 국물 요리용 만두를 고를 때 보면 좋은 세 가지 기준을 정리했습니다.
