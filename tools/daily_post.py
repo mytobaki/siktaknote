@@ -305,7 +305,9 @@ def validate_post(data: dict, category: str, existing_slugs: set[str], catalog: 
     if not isinstance(faq, list) or len(faq) < 2:
         errs.append("faq는 최소 2개 이상이어야 합니다.")
 
-    if "|---" not in body and "| ---" not in body:
+    has_md_table = bool(re.search(r"(?m)^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$", body))
+    has_html_table = "<table" in body.lower()
+    if not (has_md_table or has_html_table):
         errs.append("본문에 Markdown 비교·정리 표(|---|)가 없습니다.")
     if "sn-chart" not in body and "sn-timeline" not in body:
         errs.append("본문에 .sn-chart 또는 .sn-timeline 시각 블록이 없습니다.")
