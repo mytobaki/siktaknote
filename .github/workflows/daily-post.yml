@@ -1,0 +1,111 @@
+name: Daily Siktaknote Post
+
+on:
+  schedule:
+    # 매일 오전 08:30 KST (UTC 23:30)
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+    inputs:
+      force_category:
+        description: '발행할 카테고리 (auto = 순환 순서 자동 선택)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - 'auto'
+          - '로컬 이야기'
+          - '부엌 꿀팁'
+          - '토박이마을 이야기'
+      dry_run:
+        description: 'true면 파일 저장·배포 없이 생성·검증만 실행'
+        required: false
+        default: false
+        type: boolean
+      force:
+        description: '오늘 날짜 글이 이미 있어도 추가 발행'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: siktaknote-daily-post
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install build dependencies
+        run: python -m pip install --upgrade pip markdown pyyaml
+
+      - name: Generate daily post
+        id: gen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::GitHub Secret 'GEMINI_API_KEY'가 등록되어 있지 않습니다."
+            exit 1
+          fi
+          ARGS="--category '${{ inputs.force_category || 'auto' }}'"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          eval python tools/daily_post.py $ARGS
+
+      - name: Build and validate site
+        if: steps.gen.outputs.published == 'true' && inputs.dry_run != true
+        run: |
+          python tools/build.py
+          python - <<'PY'
+          import json, pathlib
+          lj = json.loads(pathlib.Path("latest.json").read_text(encoding="utf-8"))
+          assert len(lj["posts"]) == 6, f"posts len={len(lj['posts'])}"
+          total = sum(lj["counts"].values())
+          expected_order = int("${{ steps.gen.outputs.order }}")
+          assert total >= 104, f"unexpected total={total}"
+          assert lj["posts"][0]["slug"] == "${{ steps.gen.outputs.slug }}", f"top slug mismatch: {lj['posts'][0]['slug']}"
+          print("VALIDATED latest.json:", lj["counts"], "top=", lj["posts"][0]["slug"], "expected_order=", expected_order)
+          PY
+
+      - name: Commit and push
+        if: steps.gen.outputs.published == 'true' && inputs.dry_run != true
+        run: |
+          git config user.name "siktaknote-bot"
+          git config user.email "bot@siktaknote.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "post: ${{ steps.gen.outputs.order }} ${{ steps.gen.outputs.title }} (${{ steps.gen.outputs.category }})"
+          git push origin main
+
+      - name: Write workflow summary
+        if: always()
+        run: |
+          {
+            echo "## 식탁노트 일일 자동 포스팅 결과"
+            if [ "${{ steps.gen.outputs.published }}" = "true" ]; then
+              echo "- 상태: **발행 완료**"
+              echo "- 번호: #${{ steps.gen.outputs.order }}"
+              echo "- 카테고리: ${{ steps.gen.outputs.category }}"
+              echo "- 제목: ${{ steps.gen.outputs.title }}"
+              echo "- 주소: https://siktaknote.com/posts/${{ steps.gen.outputs.slug }}.html"
+            else
+              echo "- 상태: 건너뜀 (${{ steps.gen.outputs.reason || '실패 또는 중단' }})"
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"

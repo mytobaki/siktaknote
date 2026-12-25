@@ -1,0 +1,156 @@
+{
+  "seasonal_notes": {
+    "01": "2027년 1월에는 설 명절 시즌에 맞춰 2027 설 선물세트(3·4·9호 등), 설 떡만둣국·전병 상차림, 기업·기관 단체선물 고르는 기준 주제를 우선 추천합니다.",
+    "02": "설 연휴 직후에는 남은 명절 식재료 활용, 따뜻한 국물 요리, 일상 한 끼 간편식 주제를 우선 추천합니다.",
+    "08": "추석 사전 준비 및 명절 선물세트·차례상 먹거리 주제를 우선 추천합니다.",
+    "09": "추석 선물세트 및 가을 나들이·간식 먹거리 주제를 우선 추천합니다.",
+    "11": "김장철·초겨울 따뜻한 만둣국·옹심이·전병 주제를 우선 추천합니다.",
+    "12": "연말 모임 안주·겨울 국물 요리·연말 선물세트(12월 26일 이후는 1월 설 준비 예고 포함) 주제를 우선 추천합니다."
+  },
+  "products": [
+    {
+      "product_no": 75,
+      "name": "고기 감자만두 (700g/1.5kg)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=75",
+      "photo": "tobaki-gogi-gamjamandu-75.jpg",
+      "cooking": "찜기 찌기, 끓는 물·국물 요리(만둣국·전골)",
+      "caution": "노밀가루 감자만두는 전자레인지·에어프라이어 조리법 금지. 손맛/수제/손으로 빚은 표현 금지.",
+      "highlights": "쫄깃한 감자피, 국산 돼지고기, 전 품목 HACCP 인증"
+    },
+    {
+      "product_no": 76,
+      "name": "김치 감자만두 (700g/1.5kg)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=76",
+      "photo": "tobaki-kimchi-gamjamandu-76.png",
+      "cooking": "찜기 찌기, 얼큰한 만둣국·전골 끓이기",
+      "caution": "노밀가루 감자만두는 전자레인지·에어프라이어 조리법 금지. 손맛/수제/손으로 빚은 표현 금지.",
+      "highlights": "쫄깃한 감자피, 매콤아삭한 김치와 국산 돼지고기, HACCP 인증"
+    },
+    {
+      "product_no": 34,
+      "name": "감자 수제비만두 (600g/1.2kg)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=34",
+      "photo": "tobaki-sujebimandu-34.jpg",
+      "cooking": "끓는 육수 물만두, 만둣국·찌개·전골 사리",
+      "caution": "전자레인지·에어프라이어 조리법 금지. 손맛/수제 표현 금지(상품명 자체 '수제비만두'만 허용).",
+      "highlights": "한입 크기 쫄깃한 감자피, 국산 돼지고기, 국물에 오래 끓여도 잘 퍼지지 않는 식감"
+    },
+    {
+      "product_no": 230,
+      "name": "감자옹심이 (500g/1kg)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=230",
+      "photo": "tobaki-ongsimi-230.jpg",
+      "cooking": "끓는 육수에 넣어 옹심이국·칼국수·전골 끓이기",
+      "caution": "전자레인지·에어프라이어 조리법 금지. '강판에 갈아'·'손맛'·'손으로 빚은' 표현 금지.",
+      "highlights": "밀가루 0%, 국산 생감자, 쫄깃하고 폭신한 강원도식 식감, HACCP 인증"
+    },
+    {
+      "product_no": 381,
+      "name": "생감자 옹심이수제비 (옹제비, 500g/3인분)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=381",
+      "photo": "tobaki-ongjebi-381.png",
+      "cooking": "끓는 육수에 넣어 수제비국·감자전골 끓이기",
+      "caution": "전자레인지·에어프라이어 조리법 금지. 특허 출원 중 항목을 '등록'으로 표기 금지.",
+      "highlights": "밀가루 0%, 국산 생감자 83.4%, 특허 출원·디자인·상표 등록 대표 제품"
+    },
+    {
+      "product_no": 390,
+      "name": "멸치육수 스프 (3팩/3인용)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=390",
+      "photo": "tobaki-broth-390.png",
+      "cooking": "끓는 물에 풀어 옹심이·만둣국·수제비 육수로 활용",
+      "caution": "근거 없는 건강 효능 표현 금지.",
+      "highlights": "국물 요리 감칠맛 간편 완성, 옹심이·만둣국과 함께 활용하기 좋은 구성"
+    },
+    {
+      "product_no": 285,
+      "name": "김치 메밀전병 (480g/1.2kg)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=285",
+      "photo": "tobaki-kimchi-jeonbyeong-285.jpg",
+      "cooking": "프라이팬에 기름을 둘러 중약불로 노릇하게 굽기",
+      "caution": "손맛/수제/손으로 빚은 표현 금지.",
+      "highlights": "국산 메밀가루 피, 숙성실에서 한 번 더 숙성한 국산 배추김치와 국산 돼지고기"
+    },
+    {
+      "product_no": 353,
+      "name": "산나물 메밀전병 (480g/1.2kg)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=353",
+      "photo": "tobaki-sannamul-jeonbyeong-353.jpg",
+      "cooking": "프라이팬에 기름을 둘러 중약불로 노릇하게 굽기",
+      "caution": "손맛/수제/빚어낸 표현 금지.",
+      "highlights": "국산 메밀피, 향긋한 국산 곤드레나물·취나물과 국산 돼지고기"
+    },
+    {
+      "product_no": 385,
+      "name": "두메손맛 백김치 메밀왕만두",
+      "url": "https://mytobaki.com/product/detail.html?product_no=385",
+      "photo": "tobaki-baekkimchi-memil-385.jpg",
+      "cooking": "찜기 찌기, 맑은 만둣국 끓이기",
+      "caution": "등록상표 '두메손맛'은 그대로 표기 가능하나 본문에서 '손맛/수제' 일반 표현 금지.",
+      "highlights": "담백하고 시원한 백김치 소와 구수한 메밀피 조합"
+    },
+    {
+      "product_no": 276,
+      "name": "산나물만두 (600g/1.2kg)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=276",
+      "photo": "tobaki-sannamul-mandu-276.jpg",
+      "cooking": "찜기 찌기, 맑은 만둣국·전골 끓이기",
+      "caution": "노밀가루 감자만두는 전자레인지·에어프라이어 조리법 금지. 손맛/수제 표현 금지.",
+      "highlights": "국산 곤드레나물·취나물과 국산 돼지고기, 쫄깃한 감자피"
+    },
+    {
+      "product_no": 366,
+      "name": "강된장 곤드레주먹밥 (500g/5개입)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=366",
+      "photo": "tobaki-gondre-jumeokbap-366.jpg",
+      "cooking": "전자레인지 700W 기준 2분 30초",
+      "caution": "조리시간 '1분 30초' 오기 금지(정본: 700W 2분 30초). 손맛/수제 표현 금지.",
+      "highlights": "쌀·강원도 생곤드레·쇠고기 3대 원재료 국산, 구수한 강된장 풍미"
+    },
+    {
+      "product_no": 392,
+      "name": "곤드레손 굴림만두 (600g/20개입)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=392",
+      "photo": "tobaki-gondre-gullim-392.jpg",
+      "cooking": "찜기 찌기, 맑은 국물·전골 끓이기",
+      "caution": "'굴려 빚은'·'손으로 빚은'·'수제' 표현 금지.",
+      "highlights": "밀가루 0%, 만두피 대신 한돈과 국산 곤드레나물을 채운 담백한 굴림만두"
+    },
+    {
+      "product_no": 45,
+      "name": "참감자떡 모듬 (700g/1.4kg)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=45",
+      "photo": "tobaki-gamjatteok-45.jpg",
+      "cooking": "김 오른 찜기 찌기, 프라이팬 살짝 굽기",
+      "caution": "감자떡만 손으로 만드는 표현을 과장 없이 제한적 허용 가능.",
+      "highlights": "강원도 전통 감자떡, 쫄깃한 식감, HACCP 인증 시설 생산"
+    },
+    {
+      "product_no": 85,
+      "name": "토박이 실속 선물세트 3호 (5종)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=85",
+      "photo": "tobaki-gift3-85.jpg",
+      "cooking": "구성 품목별 조리(찜기·프라이팬·끓이기)",
+      "caution": "12월 말에는 '연말·설 선물세트', 1월부터는 '설 선물세트' 기준으로 자연스럽게 안내. 손맛/수제 금지.",
+      "highlights": "인기 먹거리 5종 알찬 구성, 전 품목 HACCP 인증, 아이스박스 포장"
+    },
+    {
+      "product_no": 100,
+      "name": "토박이 온가족 선물세트 4호 (6종)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=100",
+      "photo": "tobaki-gift4-100.jpg",
+      "cooking": "구성 품목별 조리(찜기·프라이팬·끓이기)",
+      "caution": "12월 말에는 '연말·설 선물세트', 1월부터는 '설 선물세트' 기준으로 자연스럽게 안내. 손맛/수제 금지.",
+      "highlights": "온 가족용 먹거리 6종 구성, 전 품목 HACCP 인증, 깔끔한 선물 포장"
+    },
+    {
+      "product_no": 119,
+      "name": "토박이 명품 선물세트 9호 (12종)",
+      "url": "https://mytobaki.com/product/detail.html?product_no=119",
+      "photo": "tobaki-gift9-119.jpg",
+      "cooking": "구성 품목별 조리(찜기·프라이팬·끓이기)",
+      "caution": "12월 말에는 '연말·설 선물세트', 1월부터는 '설 선물세트' 기준으로 자연스럽게 안내. 손맛/수제 금지.",
+      "highlights": "대표 먹거리 12종 풍성한 구성, HACCP 인증, 중소벤처기업부 장관 표창 2관왕 브랜드"
+    }
+  ]
+}

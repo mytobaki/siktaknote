@@ -1,13 +1,26 @@
 {
   "site": "https://siktaknote.com",
   "site_name": "식탁노트",
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-26",
   "counts": {
-    "kitchen": 54,
+    "kitchen": 55,
     "local": 40,
     "tobaki": 10
   },
   "posts": [
+    {
+      "order": 105,
+      "slug": "sagol-broth-4-steps",
+      "title": "사골국물 끓이는 법 4단계 — 핏물 빼기부터 우리기 횟수·보관까지",
+      "description": "겨울 국물 요리와 새해 떡국에 두루 쓰는 사골국물 끓이는 법 4단계입니다. 핏물 빼기부터 우리기 횟수, 기름 걷기와 냉동 보관까지 정리했습니다.",
+      "category": "부엌 꿀팁",
+      "category_slug": "kitchen",
+      "badge": "부엌 꿀팁",
+      "date": "2026-12-26",
+      "url": "https://siktaknote.com/posts/sagol-broth-4-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=sagol-broth-4-steps",
+      "image": "https://siktaknote.com/assets/photos/ai-sagol-broth-4-steps-hero.jpg",
+      "alt": "겨울 햇살이 드는 한국 부엌에서 뽀얗게 우러난 사골국물이 냄비에 담겨 있고 대파와 소금이 곁들여진 모습"
+    },
     {
       "order": 104,
       "slug": "winter-festivals-dec24-3-spots",
@@ -72,23 +85,23 @@
       "url": "https://siktaknote.com/posts/gangwon-memil-jeonbyeong-4-stories.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=gangwon-memil-jeonbyeong-4-stories",
       "image": "https://siktaknote.com/assets/photos/tobaki-kimchi-jeonbyeong-285.jpg",
       "alt": "토박이마을 김치 메밀전병 공식 상품 원본 사진"
-    },
-    {
-      "order": 99,
-      "slug": "gamjatteok-steaming-3-tips",
-      "title": "감자떡 쫄깃하게 찌고 보관하는 3가지 요령 — 굳지 않게 즐기는 법",
-      "description": "감자떡은 찌는 시간과 식히는 타이밍만 맞춰도 말랑하고 쫄깃한 식감이 훨씬 오래갑니다. 찜기 조리법, 기름 살짝 바르는 요령, 냉동 보관법까지 딱 세 가지로 정리했습니다.",
-      "category": "토박이마을 이야기",
-      "category_slug": "tobaki",
-      "badge": "토박이마을 이야기",
-      "date": "2026-12-22",
-      "url": "https://siktaknote.com/posts/gamjatteok-steaming-3-tips.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=gamjatteok-steaming-3-tips",
-      "image": "https://siktaknote.com/assets/photos/tobaki-gamjatteok-45.jpg",
-      "alt": "토박이마을 참감자떡 모듬 공식 상품 원본 사진"
     }
   ],
   "by_category": {
     "kitchen": [
+      {
+        "order": 105,
+        "slug": "sagol-broth-4-steps",
+        "title": "사골국물 끓이는 법 4단계 — 핏물 빼기부터 우리기 횟수·보관까지",
+        "description": "겨울 국물 요리와 새해 떡국에 두루 쓰는 사골국물 끓이는 법 4단계입니다. 핏물 빼기부터 우리기 횟수, 기름 걷기와 냉동 보관까지 정리했습니다.",
+        "category": "부엌 꿀팁",
+        "category_slug": "kitchen",
+        "badge": "부엌 꿀팁",
+        "date": "2026-12-26",
+        "url": "https://siktaknote.com/posts/sagol-broth-4-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=sagol-broth-4-steps",
+        "image": "https://siktaknote.com/assets/photos/ai-sagol-broth-4-steps-hero.jpg",
+        "alt": "겨울 햇살이 드는 한국 부엌에서 뽀얗게 우러난 사골국물이 냄비에 담겨 있고 대파와 소금이 곁들여진 모습"
+      },
       {
         "order": 88,
         "slug": "mumallaengi-steps",
@@ -101,19 +114,6 @@
         "url": "https://siktaknote.com/posts/mumallaengi-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=mumallaengi-steps",
         "image": "https://siktaknote.com/assets/photos/ai-88-mumallaengi-hero.jpg",
         "alt": "겨울 햇살 아래 채반에 펼쳐 말리는 무말랭이"
-      },
-      {
-        "order": 87,
-        "slug": "leftover-kimjang-uses",
-        "title": "김장 끝나고 남은 재료 활용법 5가지",
-        "description": "김장이 끝나면 양념 한 통, 배추 겉잎, 무 반 토막, 쪽파 자투리가 꼭 남는데요. 양념 소분 냉동, 우거지 얼리기, 무 반찬, 겉절이와 보쌈, 김치전과 찌개까지 남은 재료를 알뜰하게 쓰는 다섯 가지 방법과 식약처 보관 온도 기준을 알려 드립니다.",
-        "category": "부엌 꿀팁",
-        "category_slug": "kitchen",
-        "badge": "부엌 꿀팁",
-        "date": "2026-12-03",
-        "url": "https://siktaknote.com/posts/leftover-kimjang-uses.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=leftover-kimjang-uses",
-        "image": "https://images.unsplash.com/photo-1760228865341-675704c22a5b?w=720&q=75&auto=format&fit=crop&h=450",
-        "alt": "두부와 파를 올려 끓인 빨간 찌개"
       }
     ],
     "local": [
