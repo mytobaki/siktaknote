@@ -1,13 +1,26 @@
 {
   "site": "https://siktaknote.com",
   "site_name": "식탁노트",
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "counts": {
     "kitchen": 55,
-    "local": 40,
+    "local": 41,
     "tobaki": 11
   },
   "posts": [
+    {
+      "order": 107,
+      "slug": "yeongdeok-snow-crab-4-stories",
+      "title": "영덕 대게 이야기, 겨울 제철에 알고 먹으면 더 맛있는 4가지",
+      "description": "연말 모임과 1월 설 명절을 앞두고 제철을 맞은 영덕 대게의 이름 유래, 홍게·박달대게 구별법, 찜과 대게탕 즐기기, 고르는 기준 4가지를 정리했습니다.",
+      "category": "로컬 이야기",
+      "category_slug": "local",
+      "badge": "그 지역의 맛 · 경북",
+      "date": "2026-12-28",
+      "url": "https://siktaknote.com/posts/yeongdeok-snow-crab-4-stories.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=yeongdeok-snow-crab-4-stories",
+      "image": "https://siktaknote.com/assets/photos/ai-yeongdeok-snow-crab-4-stories-hero.jpg",
+      "alt": "김이 모락모락 나는 찜기에 붉게 익은 영덕 대게 한 마리와 먹기 좋게 손질한 다리살이 차려진 겨울 식탁"
+    },
     {
       "order": 106,
       "slug": "gondre-gullim-mandu-3-ways",
@@ -72,19 +85,6 @@
       "url": "https://siktaknote.com/posts/manduguk-gamja-sujebi-3-ideas.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=manduguk-gamja-sujebi-3-ideas",
       "image": "https://siktaknote.com/assets/photos/tobaki-sujebimandu-34.jpg",
       "alt": "토박이마을 감자 수제비만두 공식 상품 원본 사진"
-    },
-    {
-      "order": 101,
-      "slug": "gondre-siraegi-winter-storage-3-tips",
-      "title": "겨울 밥상 곤드레·시래기 향 살리는 손질·보관 3가지",
-      "description": "말린 곤드레나 시래기를 삶아 두고 나면 금세 쉬거나 향이 날아가 버리죠? 불리고 삶는 물 온도, 물기 빼기, 소분 냉동법까지 딱 세 가지만 챙기면 겨울 내내 향긋하게 꺼내 드실 수 있습니다.",
-      "category": "토박이마을 이야기",
-      "category_slug": "tobaki",
-      "badge": "토박이마을 이야기",
-      "date": "2026-12-22",
-      "url": "https://siktaknote.com/posts/gondre-siraegi-winter-storage-3-tips.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=gondre-siraegi-winter-storage-3-tips",
-      "image": "https://siktaknote.com/assets/photos/tobaki-gondre-jumeokbap-366.jpg",
-      "alt": "토박이마을 강된장 곤드레주먹밥 공식 상품 원본 사진"
     }
   ],
   "by_category": {
@@ -118,6 +118,19 @@
     ],
     "local": [
       {
+        "order": 107,
+        "slug": "yeongdeok-snow-crab-4-stories",
+        "title": "영덕 대게 이야기, 겨울 제철에 알고 먹으면 더 맛있는 4가지",
+        "description": "연말 모임과 1월 설 명절을 앞두고 제철을 맞은 영덕 대게의 이름 유래, 홍게·박달대게 구별법, 찜과 대게탕 즐기기, 고르는 기준 4가지를 정리했습니다.",
+        "category": "로컬 이야기",
+        "category_slug": "local",
+        "badge": "그 지역의 맛 · 경북",
+        "date": "2026-12-28",
+        "url": "https://siktaknote.com/posts/yeongdeok-snow-crab-4-stories.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=yeongdeok-snow-crab-4-stories",
+        "image": "https://siktaknote.com/assets/photos/ai-yeongdeok-snow-crab-4-stories-hero.jpg",
+        "alt": "김이 모락모락 나는 찜기에 붉게 익은 영덕 대게 한 마리와 먹기 좋게 손질한 다리살이 차려진 겨울 식탁"
+      },
+      {
         "order": 104,
         "slug": "winter-festivals-dec24-3-spots",
         "title": "12월 24일 개막하는 전국 겨울 축제 3곳 — 일정·요금·하루 코스 비교",
@@ -129,19 +142,6 @@
         "url": "https://siktaknote.com/posts/winter-festivals-dec24-3-spots.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=winter-festivals-dec24-3-spots",
         "image": "https://siktaknote.com/assets/photos/ai-winter-festivals-dec24-hero.jpg",
         "alt": "눈 내린 겨울 계곡의 얼음분수 풍경"
-      },
-      {
-        "order": 93,
-        "slug": "beolgyo-kkomak-story",
-        "title": "벌교 꼬막 이야기 — 뻘배와 태백산맥, 꼬막 3가지 구별법",
-        "description": "겨울 보성 벌교의 꼬막 이야기를 담았어요. 여자만 갯벌과 뻘배, 참꼬막·새꼬막·피꼬막 3가지 구별법, 소설 『태백산맥』 속 꼬막, 2010년 8,500톤에서 지난해 26톤으로 줄어든 참꼬막 소식과 올해 축제까지 확인된 내용만 정리했습니다.",
-        "category": "로컬 이야기",
-        "category_slug": "local",
-        "badge": "그 지역의 맛 · 전남",
-        "date": "2026-12-03",
-        "url": "https://siktaknote.com/posts/beolgyo-kkomak-story.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=beolgyo-kkomak-story",
-        "image": "https://images.unsplash.com/photo-1758638211097-6acf0dcf7720?w=720&q=75&auto=format&fit=crop&h=450",
-        "alt": "썰물 때 드러난 갯벌 위에 작은 어선들이 얹혀 있는 바닷가 풍경"
       }
     ],
     "tobaki": [
