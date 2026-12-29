@@ -1,13 +1,26 @@
 {
   "site": "https://siktaknote.com",
   "site_name": "식탁노트",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "counts": {
-    "kitchen": 55,
+    "kitchen": 56,
     "local": 41,
     "tobaki": 11
   },
   "posts": [
+    {
+      "order": 108,
+      "slug": "tteokguk-rice-cake-prep-4-steps",
+      "title": "떡국떡 보관·해동·끓이는 법 4단계 — 안 퍼지고 쫄깃하게 살리는 요령",
+      "description": "새해 떡국부터 설 명절 준비까지 떡국떡이 갈라지거나 퍼지지 않게 지키는 보관·해동·조리 4단계 요령을 식품 보관 원리와 함께 정리했습니다.",
+      "category": "부엌 꿀팁",
+      "category_slug": "kitchen",
+      "badge": "부엌 꿀팁",
+      "date": "2026-12-29",
+      "url": "https://siktaknote.com/posts/tteokguk-rice-cake-prep-4-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=tteokguk-rice-cake-prep-4-steps",
+      "image": "https://siktaknote.com/assets/photos/ai-tteokguk-rice-cake-prep-4-steps-hero.jpg",
+      "alt": "도자기 그릇에 담긴 흰 떡국떡과 밀폐 용기, 맑은 육수가 담긴 냄비가 놓인 자연광 부엌 풍경"
+    },
     {
       "order": 107,
       "slug": "yeongdeok-snow-crab-4-stories",
@@ -72,23 +85,23 @@
       "url": "https://siktaknote.com/posts/gangwon-food-gift-set-3-checks.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=gangwon-food-gift-set-3-checks",
       "image": "https://siktaknote.com/assets/photos/tobaki-gift9-119.jpg",
       "alt": "토박이마을 명품 연말선물세트 9호 공식 상품 원본 사진"
-    },
-    {
-      "order": 102,
-      "slug": "manduguk-gamja-sujebi-3-ideas",
-      "title": "겨울 만둣국·전골에 잘 어울리는 만두 고르는 3가지 기준",
-      "description": "끓는 국물에 넣으면 피가 쉽게 풀어져 버리는 만두가 있는가 하면, 마지막 한 숟갈까지 쫄깃한 만두도 있습니다. 국물 요리용 만두를 고를 때 보면 좋은 세 가지 기준을 정리했습니다.",
-      "category": "토박이마을 이야기",
-      "category_slug": "tobaki",
-      "badge": "토박이마을 이야기",
-      "date": "2026-12-22",
-      "url": "https://siktaknote.com/posts/manduguk-gamja-sujebi-3-ideas.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=manduguk-gamja-sujebi-3-ideas",
-      "image": "https://siktaknote.com/assets/photos/tobaki-sujebimandu-34.jpg",
-      "alt": "토박이마을 감자 수제비만두 공식 상품 원본 사진"
     }
   ],
   "by_category": {
     "kitchen": [
+      {
+        "order": 108,
+        "slug": "tteokguk-rice-cake-prep-4-steps",
+        "title": "떡국떡 보관·해동·끓이는 법 4단계 — 안 퍼지고 쫄깃하게 살리는 요령",
+        "description": "새해 떡국부터 설 명절 준비까지 떡국떡이 갈라지거나 퍼지지 않게 지키는 보관·해동·조리 4단계 요령을 식품 보관 원리와 함께 정리했습니다.",
+        "category": "부엌 꿀팁",
+        "category_slug": "kitchen",
+        "badge": "부엌 꿀팁",
+        "date": "2026-12-29",
+        "url": "https://siktaknote.com/posts/tteokguk-rice-cake-prep-4-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=tteokguk-rice-cake-prep-4-steps",
+        "image": "https://siktaknote.com/assets/photos/ai-tteokguk-rice-cake-prep-4-steps-hero.jpg",
+        "alt": "도자기 그릇에 담긴 흰 떡국떡과 밀폐 용기, 맑은 육수가 담긴 냄비가 놓인 자연광 부엌 풍경"
+      },
       {
         "order": 105,
         "slug": "sagol-broth-4-steps",
@@ -101,19 +114,6 @@
         "url": "https://siktaknote.com/posts/sagol-broth-4-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=sagol-broth-4-steps",
         "image": "https://siktaknote.com/assets/photos/ai-sagol-broth-4-steps-hero.jpg",
         "alt": "겨울 햇살이 드는 한국 부엌에서 뽀얗게 우러난 사골국물이 냄비에 담겨 있고 대파와 소금이 곁들여진 모습"
-      },
-      {
-        "order": 88,
-        "slug": "mumallaengi-steps",
-        "title": "무말랭이 만드는 법 4단계, 겨울 무로 집에서 말리기",
-        "description": "겨울 무로 집에서 무말랭이 만드는 법을 4단계로 알려 드려요. 무 고르고 써는 두께, 햇볕·식품건조기·베란다에서 말리는 요령, 다 말랐는지 확인하는 법, 밀폐·냉동 보관, 미지근한 물에 불려 오독오독하게 무치는 순서까지 차근차근 담았습니다.",
-        "category": "부엌 꿀팁",
-        "category_slug": "kitchen",
-        "badge": "부엌 꿀팁",
-        "date": "2026-12-03",
-        "url": "https://siktaknote.com/posts/mumallaengi-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=mumallaengi-steps",
-        "image": "https://siktaknote.com/assets/photos/ai-88-mumallaengi-hero.jpg",
-        "alt": "겨울 햇살 아래 채반에 펼쳐 말리는 무말랭이"
       }
     ],
     "local": [
