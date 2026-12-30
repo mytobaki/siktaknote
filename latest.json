@@ -1,13 +1,26 @@
 {
   "site": "https://siktaknote.com",
   "site_name": "식탁노트",
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "counts": {
     "kitchen": 56,
     "local": 41,
-    "tobaki": 11
+    "tobaki": 12
   },
   "posts": [
+    {
+      "order": 109,
+      "slug": "year-end-new-year-table-4-ways",
+      "title": "연말 모임 안주부터 설맞이 국물까지, 겨울 별미 상차림 4가지",
+      "description": "연말 모임 안주로 좋은 메밀전병부터 겨울 국물용 생감자 옹심이수제비, 새해 만둣국, 연말·설 선물세트까지 겨울 상차림 4가지를 정리했습니다.",
+      "category": "토박이마을 이야기",
+      "category_slug": "tobaki",
+      "badge": "토박이마을 이야기",
+      "date": "2026-12-30",
+      "url": "https://siktaknote.com/posts/year-end-new-year-table-4-ways.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=year-end-new-year-table-4-ways",
+      "image": "https://siktaknote.com/assets/photos/tobaki-ongjebi-381.png",
+      "alt": "국산 생감자 83.4%로 만든 토박이마을 생감자 옹심이수제비(옹제비) 대표 이미지"
+    },
     {
       "order": 108,
       "slug": "tteokguk-rice-cake-prep-4-steps",
@@ -72,19 +85,6 @@
       "url": "https://siktaknote.com/posts/winter-festivals-dec24-3-spots.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=winter-festivals-dec24-3-spots",
       "image": "https://siktaknote.com/assets/photos/ai-winter-festivals-dec24-hero.jpg",
       "alt": "눈 내린 겨울 계곡의 얼음분수 풍경"
-    },
-    {
-      "order": 103,
-      "slug": "gangwon-food-gift-set-3-checks",
-      "title": "연말·명절 강원도 먹거리 선물세트 고를 때 확인하는 3가지",
-      "description": "고마운 분께 보낼 선물세트를 고를 때는 가격보다 받는 분의 식구 수, 구성 다양성, 인증과 포장 상태를 먼저 보면 실패가 없습니다. 토박이마을 선물세트 3·4·9호 기준으로 정리했습니다.",
-      "category": "토박이마을 이야기",
-      "category_slug": "tobaki",
-      "badge": "토박이마을 이야기",
-      "date": "2026-12-22",
-      "url": "https://siktaknote.com/posts/gangwon-food-gift-set-3-checks.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=gangwon-food-gift-set-3-checks",
-      "image": "https://siktaknote.com/assets/photos/tobaki-gift9-119.jpg",
-      "alt": "토박이마을 명품 연말선물세트 9호 공식 상품 원본 사진"
     }
   ],
   "by_category": {
@@ -146,6 +146,19 @@
     ],
     "tobaki": [
       {
+        "order": 109,
+        "slug": "year-end-new-year-table-4-ways",
+        "title": "연말 모임 안주부터 설맞이 국물까지, 겨울 별미 상차림 4가지",
+        "description": "연말 모임 안주로 좋은 메밀전병부터 겨울 국물용 생감자 옹심이수제비, 새해 만둣국, 연말·설 선물세트까지 겨울 상차림 4가지를 정리했습니다.",
+        "category": "토박이마을 이야기",
+        "category_slug": "tobaki",
+        "badge": "토박이마을 이야기",
+        "date": "2026-12-30",
+        "url": "https://siktaknote.com/posts/year-end-new-year-table-4-ways.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=year-end-new-year-table-4-ways",
+        "image": "https://siktaknote.com/assets/photos/tobaki-ongjebi-381.png",
+        "alt": "국산 생감자 83.4%로 만든 토박이마을 생감자 옹심이수제비(옹제비) 대표 이미지"
+      },
+      {
         "order": 106,
         "slug": "gondre-gullim-mandu-3-ways",
         "title": "연말·새해 곤드레손 굴림만두 즐기는 3가지 — 찜·만둣국·만두별 비교",
@@ -157,19 +170,6 @@
         "url": "https://siktaknote.com/posts/gondre-gullim-mandu-3-ways.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=gondre-gullim-mandu-3-ways",
         "image": "https://siktaknote.com/assets/photos/tobaki-gondre-gullim-392.jpg",
         "alt": "토박이마을 곤드레손 굴림만두 공식 상품 원본 사진"
-      },
-      {
-        "order": 103,
-        "slug": "gangwon-food-gift-set-3-checks",
-        "title": "연말·명절 강원도 먹거리 선물세트 고를 때 확인하는 3가지",
-        "description": "고마운 분께 보낼 선물세트를 고를 때는 가격보다 받는 분의 식구 수, 구성 다양성, 인증과 포장 상태를 먼저 보면 실패가 없습니다. 토박이마을 선물세트 3·4·9호 기준으로 정리했습니다.",
-        "category": "토박이마을 이야기",
-        "category_slug": "tobaki",
-        "badge": "토박이마을 이야기",
-        "date": "2026-12-22",
-        "url": "https://siktaknote.com/posts/gangwon-food-gift-set-3-checks.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=gangwon-food-gift-set-3-checks",
-        "image": "https://siktaknote.com/assets/photos/tobaki-gift9-119.jpg",
-        "alt": "토박이마을 명품 연말선물세트 9호 공식 상품 원본 사진"
       }
     ]
   }
