@@ -1,13 +1,26 @@
 {
   "site": "https://siktaknote.com",
   "site_name": "식탁노트",
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "counts": {
     "kitchen": 56,
-    "local": 41,
+    "local": 42,
     "tobaki": 12
   },
   "posts": [
+    {
+      "order": 110,
+      "slug": "jangheung-maesaengi-4-stories",
+      "title": "장흥 매생이 이야기 — 겨울 바다부터 새해 밥상까지 4가지",
+      "description": "전남 장흥 내저마을에서 시작된 매생이 양식 내력부터 한 '재기' 단위, 김이 나지 않는 국물의 비밀과 새해 매생이 떡국 활용법까지 정리했습니다.",
+      "category": "로컬 이야기",
+      "category_slug": "local",
+      "badge": "그 지역의 맛 · 전남",
+      "date": "2026-12-31",
+      "url": "https://siktaknote.com/posts/jangheung-maesaengi-4-stories.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=jangheung-maesaengi-4-stories",
+      "image": "https://siktaknote.com/assets/photos/ai-jangheung-maesaengi-4-stories-hero.jpg",
+      "alt": "겨울 아침 햇살 아래 맑은 국물과 굴이 어우러진 매생이굴국 한 그릇"
+    },
     {
       "order": 109,
       "slug": "year-end-new-year-table-4-ways",
@@ -72,19 +85,6 @@
       "url": "https://siktaknote.com/posts/sagol-broth-4-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=sagol-broth-4-steps",
       "image": "https://siktaknote.com/assets/photos/ai-sagol-broth-4-steps-hero.jpg",
       "alt": "겨울 햇살이 드는 한국 부엌에서 뽀얗게 우러난 사골국물이 냄비에 담겨 있고 대파와 소금이 곁들여진 모습"
-    },
-    {
-      "order": 104,
-      "slug": "winter-festivals-dec24-3-spots",
-      "title": "12월 24일 개막하는 전국 겨울 축제 3곳 — 일정·요금·하루 코스 비교",
-      "description": "내일(12월 24일) 나란히 문을 여는 충남 청양 칠갑산 얼음분수축제, 경기 포천 백운계곡 동장군축제, 전북 남원겨울동화축제 3곳의 공식 일정, 입장·체험 요금, 추천 하루 코스를 표와 그래프로 한눈에 정리했습니다.",
-      "category": "로컬 이야기",
-      "category_slug": "local",
-      "badge": "떠나는 날 · 전국",
-      "date": "2026-12-23",
-      "url": "https://siktaknote.com/posts/winter-festivals-dec24-3-spots.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=winter-festivals-dec24-3-spots",
-      "image": "https://siktaknote.com/assets/photos/ai-winter-festivals-dec24-hero.jpg",
-      "alt": "눈 내린 겨울 계곡의 얼음분수 풍경"
     }
   ],
   "by_category": {
@@ -118,6 +118,19 @@
     ],
     "local": [
       {
+        "order": 110,
+        "slug": "jangheung-maesaengi-4-stories",
+        "title": "장흥 매생이 이야기 — 겨울 바다부터 새해 밥상까지 4가지",
+        "description": "전남 장흥 내저마을에서 시작된 매생이 양식 내력부터 한 '재기' 단위, 김이 나지 않는 국물의 비밀과 새해 매생이 떡국 활용법까지 정리했습니다.",
+        "category": "로컬 이야기",
+        "category_slug": "local",
+        "badge": "그 지역의 맛 · 전남",
+        "date": "2026-12-31",
+        "url": "https://siktaknote.com/posts/jangheung-maesaengi-4-stories.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=jangheung-maesaengi-4-stories",
+        "image": "https://siktaknote.com/assets/photos/ai-jangheung-maesaengi-4-stories-hero.jpg",
+        "alt": "겨울 아침 햇살 아래 맑은 국물과 굴이 어우러진 매생이굴국 한 그릇"
+      },
+      {
         "order": 107,
         "slug": "yeongdeok-snow-crab-4-stories",
         "title": "영덕 대게 이야기, 겨울 제철에 알고 먹으면 더 맛있는 4가지",
@@ -129,19 +142,6 @@
         "url": "https://siktaknote.com/posts/yeongdeok-snow-crab-4-stories.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=yeongdeok-snow-crab-4-stories",
         "image": "https://siktaknote.com/assets/photos/ai-yeongdeok-snow-crab-4-stories-hero.jpg",
         "alt": "김이 모락모락 나는 찜기에 붉게 익은 영덕 대게 한 마리와 먹기 좋게 손질한 다리살이 차려진 겨울 식탁"
-      },
-      {
-        "order": 104,
-        "slug": "winter-festivals-dec24-3-spots",
-        "title": "12월 24일 개막하는 전국 겨울 축제 3곳 — 일정·요금·하루 코스 비교",
-        "description": "내일(12월 24일) 나란히 문을 여는 충남 청양 칠갑산 얼음분수축제, 경기 포천 백운계곡 동장군축제, 전북 남원겨울동화축제 3곳의 공식 일정, 입장·체험 요금, 추천 하루 코스를 표와 그래프로 한눈에 정리했습니다.",
-        "category": "로컬 이야기",
-        "category_slug": "local",
-        "badge": "떠나는 날 · 전국",
-        "date": "2026-12-23",
-        "url": "https://siktaknote.com/posts/winter-festivals-dec24-3-spots.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=winter-festivals-dec24-3-spots",
-        "image": "https://siktaknote.com/assets/photos/ai-winter-festivals-dec24-hero.jpg",
-        "alt": "눈 내린 겨울 계곡의 얼음분수 풍경"
       }
     ],
     "tobaki": [
