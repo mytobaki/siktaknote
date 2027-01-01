@@ -1,13 +1,26 @@
 {
   "site": "https://siktaknote.com",
   "site_name": "식탁노트",
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "counts": {
-    "kitchen": 56,
+    "kitchen": 57,
     "local": 42,
     "tobaki": 12
   },
   "posts": [
+    {
+      "order": 111,
+      "slug": "beef-storage-thawing-4-tips",
+      "title": "소고기 보관·해동법 4가지 — 냉장 숙성부터 육즙 지키는 해동 원칙까지",
+      "description": "새해 떡국용 정육부터 설 선물세트 한우까지, 농촌진흥청과 식약처 자료를 바탕으로 소고기 보관과 해동 원리 4가지를 정리했습니다.",
+      "category": "부엌 꿀팁",
+      "category_slug": "kitchen",
+      "badge": "부엌 꿀팁",
+      "date": "2027-01-01",
+      "url": "https://siktaknote.com/posts/beef-storage-thawing-4-tips.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=beef-storage-thawing-4-tips",
+      "image": "https://siktaknote.com/assets/photos/ai-beef-storage-thawing-4-tips-hero.jpg",
+      "alt": "자연광이 드는 한국 부엌 나무 도마 위에 놓인 신선한 소고기와 진공포장 손질 준비 모습"
+    },
     {
       "order": 110,
       "slug": "jangheung-maesaengi-4-stories",
@@ -72,23 +85,23 @@
       "url": "https://siktaknote.com/posts/gondre-gullim-mandu-3-ways.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=gondre-gullim-mandu-3-ways",
       "image": "https://siktaknote.com/assets/photos/tobaki-gondre-gullim-392.jpg",
       "alt": "토박이마을 곤드레손 굴림만두 공식 상품 원본 사진"
-    },
-    {
-      "order": 105,
-      "slug": "sagol-broth-4-steps",
-      "title": "사골국물 끓이는 법 4단계 — 핏물 빼기부터 우리기 횟수·보관까지",
-      "description": "겨울 국물 요리와 새해 떡국에 두루 쓰는 사골국물 끓이는 법 4단계입니다. 핏물 빼기부터 우리기 횟수, 기름 걷기와 냉동 보관까지 정리했습니다.",
-      "category": "부엌 꿀팁",
-      "category_slug": "kitchen",
-      "badge": "부엌 꿀팁",
-      "date": "2026-12-26",
-      "url": "https://siktaknote.com/posts/sagol-broth-4-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=sagol-broth-4-steps",
-      "image": "https://siktaknote.com/assets/photos/ai-sagol-broth-4-steps-hero.jpg",
-      "alt": "겨울 햇살이 드는 한국 부엌에서 뽀얗게 우러난 사골국물이 냄비에 담겨 있고 대파와 소금이 곁들여진 모습"
     }
   ],
   "by_category": {
     "kitchen": [
+      {
+        "order": 111,
+        "slug": "beef-storage-thawing-4-tips",
+        "title": "소고기 보관·해동법 4가지 — 냉장 숙성부터 육즙 지키는 해동 원칙까지",
+        "description": "새해 떡국용 정육부터 설 선물세트 한우까지, 농촌진흥청과 식약처 자료를 바탕으로 소고기 보관과 해동 원리 4가지를 정리했습니다.",
+        "category": "부엌 꿀팁",
+        "category_slug": "kitchen",
+        "badge": "부엌 꿀팁",
+        "date": "2027-01-01",
+        "url": "https://siktaknote.com/posts/beef-storage-thawing-4-tips.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=beef-storage-thawing-4-tips",
+        "image": "https://siktaknote.com/assets/photos/ai-beef-storage-thawing-4-tips-hero.jpg",
+        "alt": "자연광이 드는 한국 부엌 나무 도마 위에 놓인 신선한 소고기와 진공포장 손질 준비 모습"
+      },
       {
         "order": 108,
         "slug": "tteokguk-rice-cake-prep-4-steps",
@@ -101,19 +114,6 @@
         "url": "https://siktaknote.com/posts/tteokguk-rice-cake-prep-4-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=tteokguk-rice-cake-prep-4-steps",
         "image": "https://siktaknote.com/assets/photos/ai-tteokguk-rice-cake-prep-4-steps-hero.jpg",
         "alt": "도자기 그릇에 담긴 흰 떡국떡과 밀폐 용기, 맑은 육수가 담긴 냄비가 놓인 자연광 부엌 풍경"
-      },
-      {
-        "order": 105,
-        "slug": "sagol-broth-4-steps",
-        "title": "사골국물 끓이는 법 4단계 — 핏물 빼기부터 우리기 횟수·보관까지",
-        "description": "겨울 국물 요리와 새해 떡국에 두루 쓰는 사골국물 끓이는 법 4단계입니다. 핏물 빼기부터 우리기 횟수, 기름 걷기와 냉동 보관까지 정리했습니다.",
-        "category": "부엌 꿀팁",
-        "category_slug": "kitchen",
-        "badge": "부엌 꿀팁",
-        "date": "2026-12-26",
-        "url": "https://siktaknote.com/posts/sagol-broth-4-steps.html?utm_source=mytobaki&utm_medium=home_feed&utm_campaign=sagol-broth-4-steps",
-        "image": "https://siktaknote.com/assets/photos/ai-sagol-broth-4-steps-hero.jpg",
-        "alt": "겨울 햇살이 드는 한국 부엌에서 뽀얗게 우러난 사골국물이 냄비에 담겨 있고 대파와 소금이 곁들여진 모습"
       }
     ],
     "local": [
